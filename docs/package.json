@@ -18,7 +18,7 @@
     "@fkui/design": "6.66.0",
     "@fkui/icon-lib-default": "6.66.0",
     "@fkui/vue": "6.66.0",
-    "@forsakringskassan/docs-live-example": "3.0.3"
+    "@forsakringskassan/docs-live-example": "3.0.4"
   },
   "devDependencies": {
     "@fkui/user-lib-vue": "*",
