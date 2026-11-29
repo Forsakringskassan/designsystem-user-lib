@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 1.5.29 (2026-11-29)
+
+### Bug Fixes
+
+* **deps:** update dependency @forsakringskassan/docs-live-example to v3.0.4 15b1b57
+
 ## 1.5.28 (2026-11-26)
 
 ### Bug Fixes
