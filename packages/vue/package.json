@@ -1,6 +1,6 @@
 {
   "name": "@fkui/user-lib-vue",
-  "version": "1.5.29",
+  "version": "1.5.30",
   "description": "Vue implementation of custom user components",
   "keywords": [
     "fkui",
@@ -45,7 +45,7 @@
     "@fkui/logic": "6.66.1",
     "@fkui/theme-default": "6.66.1",
     "@fkui/tsconfig": "6.66.0",
-    "@fkui/user-lib-design": "1.5.28",
+    "@fkui/user-lib-design": "1.5.30",
     "@fkui/vue": "6.66.1",
     "@forsakringskassan/vite-lib-config": "6.0.3",
     "@forsakringskassan/vitest-config": "5.1.0",

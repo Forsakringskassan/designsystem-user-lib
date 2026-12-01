@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 1.5.30 (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update [@fkui](undefined/fkui) packages to v6.66.1 6993fcf
+
 ## 1.5.29 (2026-11-29)
 
 ### Bug Fixes
