@@ -40,13 +40,13 @@
     "start": "vite --"
   },
   "devDependencies": {
-    "@fkui/design": "6.66.0",
-    "@fkui/icon-lib-default": "6.66.0",
-    "@fkui/logic": "6.66.0",
-    "@fkui/theme-default": "6.66.0",
+    "@fkui/design": "6.66.1",
+    "@fkui/icon-lib-default": "6.66.1",
+    "@fkui/logic": "6.66.1",
+    "@fkui/theme-default": "6.66.1",
     "@fkui/tsconfig": "6.66.0",
     "@fkui/user-lib-design": "1.5.28",
-    "@fkui/vue": "6.66.0",
+    "@fkui/vue": "6.66.1",
     "@forsakringskassan/vite-lib-config": "6.0.3",
     "@forsakringskassan/vitest-config": "5.1.0",
     "@forsakringskassan/vitest-config-jsdom": "5.1.0",
