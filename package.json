@@ -76,7 +76,7 @@
     "@forsakringskassan/eslint-config-vue": "15.14.3",
     "@forsakringskassan/prettier-config": "3.7.15",
     "@forsakringskassan/stylelint-config": "3.6.1",
-    "@forsakringskassan/vite-lib-config": "6.0.2",
+    "@forsakringskassan/vite-lib-config": "6.0.3",
     "@html-validate/release-scripts": "7.6.22",
     "@types/node": "22.20.7",
     "@typescript/native": "npm:typescript@7.0.2",
