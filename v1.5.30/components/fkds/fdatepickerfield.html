@@ -6,9 +6,9 @@
         <meta http-equiv="X-UA-Compatible" content="ie=edge" />
         <title>Datumväljare - Användaranpassat DS</title><link
             rel="stylesheet"
-            href="../../assets/docs-43299d.css"
+            href="../../assets/docs-c66b0e.css"
             crossorigin
-            integrity="sha384-VdMkA6BvsPeGPPrDPYlMfrXYDAEbfGU2FKUvEJiw2e3w+IGVuRNJ6y0BUr4xrlp9"
+            integrity="sha384-vhS7KfHv9HHreMsUvK5PnRLHz6jOdZHj6Fc871JwWwBCWWYsFhBIx3qUyIN0FCeH"
             
         />
 
@@ -57,16 +57,14 @@
         <div class="docs-page-header__right"><div class="docs-mobile-nav">
     <input id="mobile-toggle" type="checkbox" class="sr-only" aria-label="Öppen/stängd meny" />
     <label for="mobile-toggle" class="docs-mobile-nav-label">
-        <svg class="docs-icon"><use href="#docs-icon-menu"></use></svg>
+        <docs-icon name="menu" aria-hidden="true"></docs-icon>
         <span>Meny</span>
     </label>
     <nav id="nav-container" class="docs-mobile-navigation" aria-label="Mobile primär">
         <div class="docs-mobile-nav__header">
             <label for="mobile-toggle" class="docs-mobile-nav__close">
                 <span class="docs-mobile-nav__close__text">Stäng</span>
-                <svg class="docs-icon" focusable="false" aria-hidden="true">
-                    <use href="#docs-icon-close"></use>
-                </svg>
+                <docs-icon name="close" aria-hidden="true"></docs-icon>
             </label>
         </div><div id="mobile-sidenav">
 <div class="docs-mobile-nav-wrapper" >
@@ -79,9 +77,12 @@
 
     <li class="expandable">
         <details open>
-            <summary>Komponenter <svg focusable="false" class="docs-icon" aria-hidden="true"> <use href="#docs-icon-arrow-down"></use></svg></summary>
-            
+            <summary>
+                Komponenter
+                <docs-icon name="arrow-down" aria-hidden="true"></docs-icon>
+            </summary>
 
+            
 
             
                
@@ -113,9 +114,12 @@
 
     <li class="expandable">
         <details >
-            <summary>Egna komponenter <svg focusable="false" class="docs-icon" aria-hidden="true"> <use href="#docs-icon-arrow-down"></use></svg></summary>
-            
+            <summary>
+                Egna komponenter
+                <docs-icon name="arrow-down" aria-hidden="true"></docs-icon>
+            </summary>
 
+            
 
             
                
@@ -170,9 +174,12 @@
 
     <li class="expandable">
         <details open>
-            <summary>FKDS <svg focusable="false" class="docs-icon" aria-hidden="true"> <use href="#docs-icon-arrow-down"></use></svg></summary>
-            
+            <summary>
+                FKDS
+                <docs-icon name="arrow-down" aria-hidden="true"></docs-icon>
+            </summary>
 
+            
 
             
                
@@ -232,9 +239,12 @@
 
     <li class="expandable">
         <details >
-            <summary>Visuellt <svg focusable="false" class="docs-icon" aria-hidden="true"> <use href="#docs-icon-arrow-down"></use></svg></summary>
-            
+            <summary>
+                Visuellt
+                <docs-icon name="arrow-down" aria-hidden="true"></docs-icon>
+            </summary>
 
+            
 
             
                
@@ -306,9 +316,7 @@
                 <div class="toolbar"><div class="toolbar__item">
     <form id="docs-search" role="search">
         <button type="submit">
-            <svg focusable="false" class="search__icon">
-                <use xlink:href="#docs-icon-search"></use>
-            </svg>
+            <docs-icon name="search" class="docs-search__icon" aria-hidden="true"></docs-icon>
             Sök <kbd>ctrl-k</kbd>
         </button>
     </form>
@@ -325,13 +333,17 @@
 
     <input id="nav-toggle" type="checkbox" class="sidenav__toggle" aria-label="Open/close navigation" />
     <label for="nav-toggle" class="sidenav__toggle-label">
-         <svg class="docs-icon icon-menu"><use href="#docs-icon-menu"></use></svg>
-         <svg class="docs-icon icon-back"><use href="#docs-icon-chevrons-left"></use></svg>
+         <docs-icon name="menu" class="sidenav__toggle-icon-menu" aria-hidden="true"></docs-icon>
+         <docs-icon name="chevrons-left" class="sidenav__toggle-icon-back" aria-hidden="true"></docs-icon>
     </label>
 <nav class="navigation" aria-label="Sekundär">
 <ul><li class="expandable ">
         <details >
-            <summary>Egna komponenter <svg focusable="false" class="docs-icon" aria-hidden="true"> <use href="#docs-icon-arrow-down"></use></svg></summary>
+            <summary>
+                Egna komponenter
+                <docs-icon name="arrow-down" aria-hidden="true"></docs-icon>
+            </summary>
+
             
             
 <ul><li class="link ">
@@ -362,7 +374,11 @@
         </details>
     </li><li class="expandable active">
         <details open>
-            <summary>FKDS <svg focusable="false" class="docs-icon" aria-hidden="true"> <use href="#docs-icon-arrow-down"></use></svg></summary>
+            <summary>
+                FKDS
+                <docs-icon name="arrow-down" aria-hidden="true"></docs-icon>
+            </summary>
+
             
             
 <ul><li class="link active">
@@ -428,9 +444,7 @@
                         <details id="docs-outline">
                             <summary class="outline__heading">
                                 Innehåll
-                                <svg focusable="false" class="docs-icon" aria-hidden="true">
-                                    <use href="#docs-icon-arrow-down"></use>
-                                </svg>
+                                <docs-icon name="arrow-down" aria-hidden="true"></docs-icon>
                             </summary>
                             <ul>
                                 
@@ -666,9 +680,9 @@ har valt en månad som inte har några valbara datum.</p>
 
     <div class="docs-footer__right"><div class="toolbar__item">
     <span class="version">
-        <span class="version-text-block">main</span>  (<a href="https://forsakringskassan.github.io/designsystem-user-lib/commits/895980d8ffb14dfb5441e8d6e2198559c9741b0d">895980d</a>)<br />
+        <span class="version-text-block">main</span>  (<a href="https://forsakringskassan.github.io/designsystem-user-lib/commits/120fe0aafa08569bf4460dbb3adcfcc431bf00f4">120fe0a</a>)<br />
         
-       <span class="version-text-block">2026-12-01 03:52</span>
+       <span class="version-text-block">2026-12-01 03:55</span>
     </span>
 </div></div>
 </div>
@@ -746,9 +760,7 @@ har valt en månad som inte har några valbara datum.</p>
         <h1 class="docs-modal__title" id="search-dialog-title">Sök</h1>
         <button type="button" class="docs-modal__close">
             <span>Stäng</span>
-            <svg class="icon" focusable="false" aria-hidden="true">
-                <use xlink:href="#docs-icon-close"></use>
-            </svg>
+            <docs-icon name="close" aria-hidden="true"></docs-icon>
         </button>
     </div>
 
@@ -782,10 +794,10 @@ har valt en månad som inte har några valbara datum.</p>
             integrity="sha384-5O2E2PeenZ0BNtu3r2Q1WA58V1OHBj1tfpr12u41AnTHggbViobwrTZPR1qzFrcN"
             
         ></script><script
-            src="../../assets/runtime-e6d423.js"
+            src="../../assets/runtime-7e65f3.js"
             type="module"
             crossorigin
-            integrity="sha384-aC6KlajKtljgs0xvAANERMxxY0ewVHAVwrJ2YAlcELFX4uXHAcY+bxutSltDgj6Y"
+            integrity="sha384-+ObQiO/RRYmWUB8eunVZzqtFCBThnKYtYyPdLYwpfUBbHOvwqbG5nVR5aBOgsnV3"
             
         ></script><script
             src="../../assets/main-940143.js"
