@@ -47,7 +47,7 @@
     "@fkui/tsconfig": "6.66.0",
     "@fkui/user-lib-design": "1.5.30",
     "@fkui/vue": "6.66.1",
-    "@forsakringskassan/vite-lib-config": "6.0.4",
+    "@forsakringskassan/vite-lib-config": "6.0.5",
     "@forsakringskassan/vitest-config": "5.2.0",
     "@forsakringskassan/vitest-config-jsdom": "5.2.0",
     "@vue/test-utils": "2.6.0",
