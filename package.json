@@ -63,8 +63,8 @@
     ]
   },
   "devDependencies": {
-    "@fkui/date": "6.66.1",
-    "@fkui/vue": "6.66.1",
+    "@fkui/date": "7.0.1",
+    "@fkui/vue": "7.0.1",
     "@forsakringskassan/commitlint-config": "4.2.8",
     "@forsakringskassan/docs-generator": "3.32.0",
     "@forsakringskassan/docs-live-example": "3.0.4",

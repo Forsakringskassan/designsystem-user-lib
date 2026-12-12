@@ -21,11 +21,11 @@
     "src"
   ],
   "devDependencies": {
-    "@fkui/theme-default": "6.66.1"
+    "@fkui/theme-default": "7.0.1"
   },
   "peerDependencies": {
-    "@fkui/design": "^6.0.0",
-    "@fkui/theme-default": "^6.0.0",
+    "@fkui/design": "^6.0.0 || ^7.0.0",
+    "@fkui/theme-default": "^6.0.0 || ^7.0.0",
     "sass": "^1.40"
   },
   "peerDependenciesMeta": {
