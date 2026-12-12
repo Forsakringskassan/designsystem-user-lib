@@ -50,7 +50,7 @@ jobs:
             - name: Install Dependencies
               run: npm ci
             - name: npm-pkg-lint
-              uses: ext/npm-pkg-lint@bc9c66080297c2a92237f33614f3b2bfdb3d494f # v5.6.1
+              uses: ext/npm-pkg-lint@5f2605358fb5a59bee70a53948712bf34f129cb9 # v5.6.2
               with:
                   folders: packages/*
                   allow-dependencies: "@fkui/user-lib-design"
