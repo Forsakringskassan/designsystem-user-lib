@@ -27,7 +27,7 @@ function setup(options) {
   };
 }
 
-// virtual-entry:virtual:from-fkui/components/fkds/FDatepickerFieldLiveExample.vue:FDatepickerFieldLiveExample-9ffaaf.js
+// virtual-entry:virtual:from-fkui/components/fkds/FDatepickerFieldLiveExample.vue:FDatepickerFieldLiveExample-b6a1f8.js
 import { defineComponent } from "vue";
 import { DateFormat, FDate, Weekday } from "@fkui/date";
 import { FCheckboxField, FDatepickerField, FFieldset, FSelectField, FTooltip } from "@fkui/vue";
@@ -422,7 +422,7 @@ function render(_ctx, _cache, $props, $setup, $data, $options) {
 exampleComponent.render = render;
 setup({
   rootComponent: exampleComponent,
-  selector: "#example-9ffaaf"
+  selector: "#example-b6a1f8"
 });
 export {
   render

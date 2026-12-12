@@ -27,7 +27,7 @@ function setup(options) {
   };
 }
 
-// virtual-entry:virtual:from-fkui/style/DensityExample.vue:DensityExample-0d0893.js
+// virtual-entry:virtual:from-fkui/style/DensityExample.vue:DensityExample-caa51d.js
 import { defineComponent } from "vue";
 import { FDataTable, FTableColumn } from "@fkui/vue";
 import { createTextVNode as _createTextVNode, toDisplayString as _toDisplayString, resolveComponent as _resolveComponent, withCtx as _withCtx, createVNode as _createVNode, createElementVNode as _createElementVNode, openBlock as _openBlock, createElementBlock as _createElementBlock } from "vue";
@@ -176,7 +176,7 @@ function render(_ctx, _cache, $props, $setup, $data, $options) {
 exampleComponent.render = render;
 setup({
   rootComponent: exampleComponent,
-  selector: "#example-0d0893"
+  selector: "#example-caa51d"
 });
 export {
   render
