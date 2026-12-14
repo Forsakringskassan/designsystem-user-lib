@@ -4,7 +4,7 @@
   display: none;
 }
 
-.collapsed[aria-expanded=true][data-v-7a98eb26] {
+.collapsed.expanded[data-v-7a98eb26] {
   display: block;
 }
 
