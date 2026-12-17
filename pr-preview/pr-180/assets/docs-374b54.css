@@ -210,6 +210,8 @@ body {
   font-size: var(--f-font-size-standard);
   font-weight: var(--f-font-weight-normal);
   line-height: var(--f-line-height-large);
+  margin: 0;
+  padding: 0;
 }
 
 p {
@@ -5258,6 +5260,9 @@ input[type=search]:focus-visible,
     border: var(--f-border-width-medium) solid GrayText;
   }
 }
+.radio-button.disabled .radio-button__label::after {
+  background: var(--fkds-color-text-disabled);
+}
 .radio-button input[type=radio] + label::after {
   opacity: 0;
 }
@@ -5284,7 +5289,7 @@ input[type=search]:focus-visible,
   .radio-button-group--horizontal .radio-button-group__content {
     flex-direction: column;
   }
-  .radio-button-group--horizontal .radio-button-group__content .radio-button:not(:last-child) {
+  .radio-button-group--horizontal .radio-button-group__content .radio-button {
     margin-bottom: 1rem;
   }
 }
@@ -5345,6 +5350,7 @@ input[type=search]:focus-visible,
   color: var(--fkds-color-text-disabled);
   background-color: var(--fkds-color-background-disabled);
   opacity: 1;
+  cursor: default;
 }
 .select-field__select:open + .select-field__icon {
   transform: rotate(180deg);
@@ -5802,8 +5808,7 @@ input[type=search]:focus-visible,
 }
 .table-ng__cell input:focus-visible,
 .table-ng__cell button:focus-visible,
-.table-ng__cell a:focus-visible,
-.table-ng__cell [role=combobox]:focus-visible {
+.table-ng__cell a:focus-visible {
   box-shadow: none;
 }
 .table-ng__cell--static__text {
@@ -5880,6 +5885,23 @@ input[type=search]:focus-visible,
 .table-ng__cell--select .table-ng__editable {
   border: 3px solid transparent;
   box-sizing: border-box;
+  appearance: none;
+  background: transparent;
+  border-radius: 0;
+  color: inherit;
+  cursor: pointer;
+  width: 100%;
+}
+.table-ng__cell--select option {
+  background: var(--fkds-color-background-primary);
+}
+.table-ng__cell--select .table-ng__select-wrapper {
+  display: flex;
+  position: relative;
+}
+.table-ng__cell--select .table-ng__select-wrapper span {
+  right: 12px;
+  position: absolute;
 }
 .table-ng__cell--select.table-ng__cell--error:not(:has(:focus-visible)) .table-ng__editable, .table-ng__cell--text.table-ng__cell--error:not(:has(:focus-visible)) .table-ng__editable {
   box-shadow: inset 0 -3px 0 0 var(--fkds-color-feedback-border-negative);
@@ -5998,14 +6020,14 @@ input[type=search]:focus-visible,
   background: transparent;
 }
 
-.table-ng__cell--select:has([role=combobox][aria-expanded=true]) {
+.table-ng__cell--select:has([aria-expanded=true]) {
   background: transparent;
 }
-.table-ng__cell--select:has([role=combobox][aria-expanded=true]) .table-ng__editable,
-.table-ng__cell--select:has([role=combobox][aria-expanded=true]) .table-ng__editable:hover,
-.table-ng__cell--select:has([role=combobox][aria-expanded=true]) .table-ng__editable:hover:not(:focus-within),
-.table-ng__cell--select:has([role=combobox][aria-expanded=true]) .table-ng__editable:focus,
-.table-ng__cell--select:has([role=combobox][aria-expanded=true]) .table-ng__editable:focus-within {
+.table-ng__cell--select:has([aria-expanded=true]) .table-ng__editable,
+.table-ng__cell--select:has([aria-expanded=true]) .table-ng__editable:hover,
+.table-ng__cell--select:has([aria-expanded=true]) .table-ng__editable:hover:not(:focus-within),
+.table-ng__cell--select:has([aria-expanded=true]) .table-ng__editable:focus,
+.table-ng__cell--select:has([aria-expanded=true]) .table-ng__editable:focus-within {
   box-shadow: none;
   border-radius: 0;
 }
@@ -6048,26 +6070,20 @@ input[type=search]:focus-visible,
     forced-color-adjust: none;
     color: CanvasText;
   }
+  .table-ng__cell--select {
+    color: CanvasText;
+  }
 }
 @media (forced-colors: active) and (hover: hover) {
   .table-ng__cell--text:hover .table-ng__editable,
   .table-ng__cell--select:hover .table-ng__editable {
-    box-shadow: inset 0 -3px 0 0 Highlight;
+    box-shadow: none;
     border-radius: 0;
   }
 }
 @media (forced-colors: active) {
-  .table-ng__cell--text:has(:focus-visible) .table-ng__editable,
-  .table-ng__cell--select:focus-within .table-ng__editable {
+  .table-ng__cell--text:has(:focus-visible) .table-ng__editable {
     box-shadow: inset 0 -3px 0 0 Highlight;
-    border-radius: 0;
-  }
-  .table-ng__cell--select:has([role=combobox][aria-expanded=true]) .table-ng__editable,
-  .table-ng__cell--select:has([role=combobox][aria-expanded=true]) .table-ng__editable:hover,
-  .table-ng__cell--select:has([role=combobox][aria-expanded=true]) .table-ng__editable:hover:not(:focus-within),
-  .table-ng__cell--select:has([role=combobox][aria-expanded=true]) .table-ng__editable:focus,
-  .table-ng__cell--select:has([role=combobox][aria-expanded=true]) .table-ng__editable:focus-within {
-    box-shadow: none;
     border-radius: 0;
   }
   .table-ng [tabindex="0"]:focus-visible {
@@ -6075,7 +6091,7 @@ input[type=search]:focus-visible,
     outline-offset: -3px;
     background: transparent;
   }
-  .table-ng__cell :is(button, a, input, select, [role=combobox]):focus-visible {
+  .table-ng__cell :is(button, a, input, select, [tabindex="0"]):focus-visible {
     outline: none;
   }
 }
