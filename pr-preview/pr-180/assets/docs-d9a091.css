@@ -7699,6 +7699,7 @@ button.docs-topnav__anchor svg {
   display: grid;
   grid-template: "header" auto "primary" 1fr "footer" auto/minmax(0, 1fr);
   min-height: 100vh;
+  min-height: 100dvh;
 }
 
 header {
@@ -9726,6 +9727,7 @@ html {
 html,
 body {
   min-width: 320px;
+  overscroll-behavior-y: none;
 }
 
 body {
