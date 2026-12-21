@@ -81,7 +81,7 @@
     "@types/node": "22.20.8",
     "@typescript/native": "npm:typescript@7.1.2",
     "@vue/server-renderer": "3.5.48",
-    "core-js": "3.51.0",
+    "core-js": "3.52.0",
     "html-validate": "11.29.0",
     "html-validate-markdown": "6.0.0",
     "html-validate-vue": "9.3.1",
