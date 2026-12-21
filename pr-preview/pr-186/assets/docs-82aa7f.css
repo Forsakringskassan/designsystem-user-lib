@@ -8560,116 +8560,71 @@ code.hljs {
 }
 
 /*!
-  Theme: Default
-  Description: Original highlight.js style
-  Author: (c) Ivan Sagalaev <maniac@softwaremaniacs.org>
-  Maintainer: @highlightjs/core-team
-  Website: https://highlightjs.org/
-  License: see project LICENSE
-  Touched: 2021
+  Theme: a11y-light
+  Author: @ericwbailey
+  Maintainer: @ericwbailey
+
+  Based on the Tomorrow Night Eighties theme: https://github.com/isagalaev/highlight.js/blob/master/src/styles/tomorrow-night-eighties.css
 */
-/*
-This is left on purpose making default.css the single file that can be lifted
-as-is from the repository directly without the need for a build step
-
-Typically this "required" baseline CSS is added by `makestuff.js` during build.
-*/
-pre code.hljs {
-  display: block;
-  overflow-x: auto;
-  padding: 1em;
-}
-
-code.hljs {
-  padding: 3px 5px;
-}
-
-/* end baseline CSS */
 .hljs {
-  background: #F3F3F3;
-  color: #444;
+  background: light-dark(#fefefe, #2b2b2b);
+  color: light-dark(#545454, #f8f8f2);
 }
 
-/* Base color: saturation 0; */
-.hljs-subst {
-  /* default */
+/* Comment */
+.hljs-comment,
+.hljs-quote {
+  color: light-dark(#696969, #d4d0ab);
 }
 
-/* purposely ignored */
-.hljs-comment {
-  color: #697070;
-}
-
-.hljs-tag,
-.hljs-punctuation {
-  color: rgba(68, 68, 68, 0.6666666667);
-}
-
-.hljs-tag .hljs-name,
-.hljs-tag .hljs-attr {
-  color: #444;
-}
-
-.hljs-keyword,
-.hljs-attribute,
-.hljs-selector-tag,
-.hljs-meta .hljs-keyword,
-.hljs-doctag,
-.hljs-name {
-  font-weight: bold;
-}
-
-/* User color: hue: 0 */
-.hljs-type,
-.hljs-string,
-.hljs-number,
-.hljs-selector-id,
-.hljs-selector-class,
-.hljs-quote,
-.hljs-template-tag,
-.hljs-deletion {
-  color: #880000;
-}
-
-.hljs-title,
-.hljs-section {
-  color: #880000;
-  font-weight: bold;
-}
-
-.hljs-regexp,
-.hljs-symbol,
+/* Red */
 .hljs-variable,
 .hljs-template-variable,
-.hljs-link,
-.hljs-selector-attr,
-.hljs-operator,
-.hljs-selector-pseudo {
-  color: #ab5656;
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+  color: light-dark(#d91e18, #ffa07a);
 }
 
-/* Language color: hue: 90; */
-.hljs-literal {
-  color: #695;
-}
-
+/* Orange */
+.hljs-number,
 .hljs-built_in,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+  color: light-dark(#aa5d00, #f5ab35);
+}
+
+/* Yellow */
+.hljs-attribute {
+  color: light-dark(#aa5d00, #ffd700);
+}
+
+/* Green */
+.hljs-string,
+.hljs-symbol,
 .hljs-bullet,
-.hljs-code,
 .hljs-addition {
-  color: #397300;
+  color: light-dark(#008000, #abe338);
 }
 
-/* Meta color: hue: 200 */
-.hljs-meta {
-  color: #1f7199;
+/* Blue */
+.hljs-title,
+.hljs-section {
+  color: light-dark(#007394, #00e0e0);
 }
 
-.hljs-meta .hljs-string {
-  color: #38a;
+/* Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+  color: light-dark(#7928a1, #dcc6e0);
 }
 
-/* Misc effects */
 .hljs-emphasis {
   font-style: italic;
 }
@@ -8678,6 +8633,28 @@ code.hljs {
   font-weight: bold;
 }
 
+@media screen and (-ms-high-contrast: active) {
+  .hljs-addition,
+  .hljs-attribute,
+  .hljs-built_in,
+  .hljs-bullet,
+  .hljs-comment,
+  .hljs-link,
+  .hljs-literal,
+  .hljs-meta,
+  .hljs-number,
+  .hljs-params,
+  .hljs-string,
+  .hljs-symbol,
+  .hljs-type,
+  .hljs-quote {
+    color: highlight;
+  }
+  .hljs-keyword,
+  .hljs-selector-tag {
+    font-weight: bold;
+  }
+}
 dd > dl {
   border-left: 2px solid var(--docs-text-color-discrete);
   padding-left: 1rem;
@@ -8762,8 +8739,7 @@ main #docs-aside dd {
 }
 
 .user-background {
-  color-scheme: light dark;
-  color: CanvasText;
+  color: var(--docs-text-color-default, CanvasText);
   background: repeating-conic-gradient(Canvas 0 90deg, var(--docs-tertiary-surface, color-mix(in srgb, Canvas 92%, CanvasText)) 0 180deg) 0 0/20px 20px round;
 }
 
@@ -8812,7 +8788,7 @@ main #docs-aside dd {
 }
 
 .code-preview--borderless .live-example__controls {
-  background-color: var(--docs-code-background-color);
+  background-color: var(--live-example-controls-background, var(--docs-code-background-color));
 }
 
 .code-preview__preview {
@@ -8872,6 +8848,15 @@ main #docs-aside dd {
 
 .code-preview code {
   margin: 0;
+}
+
+.code-preview__markup > code,
+pre code.hljs {
+  background-color: var(--docs-code-block-background-color, Canvas);
+}
+
+.code-preview__markup > code:where(:not(.hljs)) {
+  color: CanvasText;
 }
 
 pre.mermaid:not([data-processed]) {
@@ -9058,9 +9043,10 @@ pre.mermaid:not([data-processed])::after {
   --docs-cookie-button-text-color: initial;
   --docs-cookie-button-border-color: initial;
   --docs-cookie-button-hover-background-color: initial;
-  --docs-code-background-color: #f4f4f4;
-  --docs-code-border-color: #ddddde;
-  --docs-code-optional-background-color: #e5e5e5;
+  --docs-code-background-color: light-dark(var(--docs-secondary-surface), var(--docs-tertiary-surface));
+  --docs-code-block-background-color: light-dark(var(--docs-subtle-surface), var(--docs-secondary-surface));
+  --docs-code-border-color: color-mix(in srgb, var(--docs-code-block-background-color) 92%, CanvasText);
+  --docs-code-optional-background-color: color-mix(in srgb, var(--docs-code-background-color) 96%, CanvasText);
   --docs-navigation-active-background: var(--docs-selection-background-color);
   --docs-navigation-active-text-color: var(--docs-selection-text-color);
   --docs-navigation-active-hover-background: transparent;
@@ -9071,6 +9057,7 @@ pre.mermaid:not([data-processed])::after {
   --docs-tab-active-border-color: var(--docs-navigation-highlight-color);
   --docs-tab-hover-border: var(--docs-tab-hover-border-color);
   --docs-tab-border-color: var(--docs-tab-active-border-color);
+  --docs-table-code-text-color: light-dark(#545454, #f8f8f2);
 }
 
 *,
@@ -9587,10 +9574,11 @@ kbd {
   outline: var(--docs-focus-outline, revert);
 }
 
-.loading .docs-page-header {
-  visibility: hidden;
+@media (width >= 640px) {
+  .loading .docs-page-header {
+    visibility: hidden;
+  }
 }
-
 header .docs-page-header {
   display: flex;
   flex-wrap: wrap;
@@ -9717,6 +9705,7 @@ header .docs-page-header__logo > a {
     width: auto;
     flex-grow: 1;
     flex-basis: 100%;
+    justify-content: space-between;
   }
 }
 .docs-mobile-nav {
