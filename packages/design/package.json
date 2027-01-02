@@ -26,7 +26,7 @@
   "peerDependencies": {
     "@fkui/design": "^6.0.0",
     "@fkui/theme-default": "^6.0.0",
-    "sass": "^1.40"
+    "sass": "^1.40 || ^2.0.0"
   },
   "peerDependenciesMeta": {
     "sass": {
